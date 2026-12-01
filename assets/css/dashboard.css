@@ -1,0 +1,603 @@
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+@keyframes munculDariBawah {
+  0% {
+    opacity: 0;
+    transform: translateY(30px); 
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);   
+  }
+}
+
+body {
+    background: url('../img/Background Perfilman.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 1000px;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    padding: 40px 0;
+    flex: 1;
+}
+
+.box-atas {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    position: absolute;
+    z-index: 1000;
+    width: 100%;
+    padding: 30px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid #333;
+}
+
+.box-tengah {
+    animation: munculDariBawah 1s ease-out forwards;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+    min-height: 700px;
+    padding: 40px;
+    background-color: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid #333;
+    border-radius: 10px;
+    display: block; 
+    overflow: hidden; 
+}
+
+.box-bawah {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    left: 0;
+    box-sizing: border-box;
+    position: absolute;
+    margin-top: 50px;  
+    padding: 40px 0;
+    background-color: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid #333;
+}
+
+.chevron {
+    transition: transform 0.3s ease; 
+    display: inline-block;
+    margin-left: 5px;
+} 
+
+.rotate {
+    transform: rotate(180deg);
+}
+
+.navbar-center {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+}
+
+.filter-item {
+    position: relative;
+}
+
+.filter-btn {
+    animation: munculDariBawah 1s ease-out forwards;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 2px; 
+}
+
+.filter-btn:hover { 
+    color:#ff0000;    
+    transition: 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.dropdown {
+    display: none !important;
+    flex-direction: column; 
+    position: absolute;
+    left: 0;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    min-width: 150px;
+    max-height: 250px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.dropdown-grid {
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px;
+}
+
+.dropdown a {
+    color: black;
+    text-decoration: none;
+    padding: 5px;
+}
+
+.dropdown a:hover {
+    color:#ff0000;
+}
+
+header {
+    text-align: center; 
+}
+
+header h1 { 
+    animation: munculDariBawah 1s ease-out forwards;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    position: fixed;
+    top: 22px;
+    left: 30px;
+    color: #fff; 
+    font-size: 30px; 
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    text-align: left;
+}
+
+header span { 
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    position: fixed;
+    color: red; 
+    font-size: 30px; 
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+    text-align: left;
+}
+
+.search-box {
+    display: flex; 
+    justify-content: flex-end;
+    padding: 15px 5px;
+    margin-top: 40px;
+    margin-right: -60px;
+}
+
+.search-box input {
+    animation: munculDariBawah 1s ease-out forwards;
+    padding: 10px 20px; 
+    width: 250px;
+    border: none; 
+    border-radius: 20px 0 0 20px;
+    background: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid #333;
+    color: #fff; 
+    outline: none;
+}
+
+.search-box button {
+    animation: munculDariBawah 1s ease-out forwards;
+    padding: 15px 25px; border: none;
+    border-radius: 0 30px 30px 0;
+    background: red; 
+    color: #fff;
+    cursor: pointer; 
+    transition: 0.3s;
+}
+
+.movie-grid {
+    display: flex;                  
+    overflow-x: auto;                
+    gap: 25px;            
+    padding: 20px 10px;              
+    width: 100%;
+    scroll-behavior: smooth;          
+    white-space: nowrap;             
+}
+
+.movie-grid::-webkit-scrollbar {
+    height: 6px;                     
+}
+
+.movie-grid::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05); 
+    border-radius: 10px;
+}
+
+.movie-grid::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);  
+    border-radius: 10px;
+}
+
+.movie-grid::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);  
+}
+
+.movie-card {
+    flex: 0 0 180px; 
+    width: 180px;                
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    padding: 15px;
+    transition: transform 0.3s ease;
+    color: #fff;
+    box-sizing: border-box;          
+}
+
+.movie-card:hover { 
+    transform: translateY(-10px); 
+}
+
+.movie-card img { 
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+    border-radius: 10px; 
+    margin-bottom: 15px; 
+}
+
+.movie-card h3 { 
+    font-size: 1.1rem; 
+    margin-bottom: 5px; 
+    white-space: nowrap;            
+    overflow: hidden;
+    text-overflow: ellipsis;            
+}
+
+.movie-card p { 
+    font-size: 0.9rem; 
+    opacity: 0.8;
+    color: #eab308;
+}
+
+.footer-main {
+    width: 90%;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.footer-col {
+    color: white;
+}
+
+.footer-col h3 { 
+    font-size: 1.8rem; 
+    margin-bottom: 15px; 
+}
+
+.footer-col h3 span1 { 
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    color: white; 
+}
+
+.footer-col h3 span2 { 
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    color: #ff0000; 
+}
+
+.footer-col h4 { 
+    margin-bottom: 20px; 
+    border-left: 3px solid #ff0000; 
+    padding-left: 10px; 
+}
+
+.footer-col h5 { 
+    margin-bottom: 65px; 
+    border-left: 3px solid #ff0000; 
+    padding-left: 10px; 
+}
+
+.footer-col p { 
+    font-size: 0.9rem; 
+    line-height: 1.6; 
+    color: rgba(255,255,255,0.8); 
+    margin-bottom: 15px; 
+}
+
+.rating-box { 
+    margin-top: 10px; 
+    font-size: 0.8rem; 
+}
+
+.stars { 
+    color: #f1c40f; 
+    margin-top: 5px; 
+}
+
+.social-grid-dev {
+    font-size: 20px;
+    display: flex;
+    margin-left: 45vh;  
+    margin-top: -29vh; 
+    
+}
+
+.social-grid-dev a { 
+    color: white; 
+    font-size: 1.2rem; 
+    transition: 0.3s; 
+}
+
+.social-grid-dev a:hover { 
+    color: #ff0000;     
+    transform: translateY(-5px); 
+}
+
+.social-icon {
+    display: flex;
+    margin-left: -15vh; 
+    gap: 10px; 
+    margin-top: 7vh;
+
+}
+
+.comment-box { 
+    display: flex; 
+    margin-top: 10px; 
+}
+
+.comment-box input {
+    background: rgba(255,255,255,0.1);
+    border: none;
+    padding: 8px;
+    color: white;
+    border-radius: 4px 0 0 4px;
+    width: 100%;
+}
+.comment-box button {
+    background: #ff0000;
+    border: none;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+.footer-bottom {
+    margin-top: 50px;
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+}
+
+.hidden {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-out; 
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.placeholder-text {
+    color: #b3b3b3;
+    font-family: 'Poppins Local', sans-serif;
+}   
+
+.lang-container {
+    animation: munculDariBawah 1s ease-out forwards;
+    position: fixed;
+    top: 25px;
+    right: 18vh; 
+}
+
+#lang-translate {
+    padding: 10px 5px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background-color: #1f1f1f;
+    backdrop-filter: blur(5px);
+    color: white;
+    cursor: pointer;
+    font-family: sans-serif;
+  
+}
+
+.user-menu {
+    position: absolute;
+    left: 20vh;
+    top: -5px;
+    position: relative;
+    display: inline-block;
+    margin-left: 15px;
+}
+.profile-circle {
+    animation: munculDariBawah 1s ease-out forwards;
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    overflow: hidden; 
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.2s;
+}
+
+.profile-circle:hover { 
+    border-color: white; 
+}
+
+.dropdown-profile {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 50px;
+    background: #141414;
+    width: 200px;
+    height: 250px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    z-index: 99999;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.7);
+    overflow: hidden;
+}
+
+.dropdown-profile.show {
+    display: block !important; 
+}
+
+.dropdown-header { 
+    padding: 12px 15px; 
+    background: #1f1f1f; 
+    text-align: left; 
+}
+
+.u-name { 
+    text-align: center;
+    color: white; 
+    font-weight: 600; 
+    margin: 0; 
+    font-size: 14px; 
+}
+
+.u-email { 
+    text-align: center;
+    color: #888; 
+    font-size: 11px; 
+    margin: 2px 0 0 0; 
+}
+
+.dropdown-profile a {
+    color: #bbb !important;
+    text-decoration: none !important;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    font-size: 13px;
+    text-align: left;
+}
+.dropdown-profile a:hover { 
+    background: #e50914; 
+    color: white; 
+}
+
+.dropdown-profile hr { 
+    border: 0; 
+    border-top: 1px solid #333; 
+    margin: 0; 
+}
+
+/* =========================================================================
+   🔥 SAKTI ADDON: STYLING FITUR GAMIFIKASI PREMIUM ACAK NONTONID
+   ========================================================================= */
+
+/* Label Emas Pojok Poster bray */
+.badge-premium {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: linear-gradient(135deg, #eab308, #ca8a04);
+    color: #fff;
+    padding: 4px 8px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Kotak Overlay Penampung Tombol Tengah bray */
+.premium-overlay {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 85%;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 5;
+}
+
+/* Efek Ketika Card Premium di-Hover User */
+.movie-card.premium-locked:hover .premium-overlay {
+    opacity: 1;
+}
+
+.movie-card.premium-locked:hover img {
+    filter: brightness(0.15) !important;
+}
+
+/* Desain Komponen Tombol Premium Baru */
+.btn-premium {
+    width: 100%;
+    padding: 8px 5px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.75rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    transition: transform 0.2s, background-color 0.2s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-premium:hover {
+    transform: scale(1.05);
+}
+
+/* Tombol Langganan Python Flask bray */
+.btn-premium.subscribe {
+    background-color: #eab308;
+    color: #000;
+}
+
+.btn-premium.subscribe:hover {
+    background-color: #facc15;
+}
+
+/* Tombol Main Kuis PHP bray */
+.btn-premium.play-quiz {
+    background-color: #dc2626;
+    color: #fff;
+}
+
+.btn-premium.play-quiz:hover {
+    background-color: #ef4444;
+}

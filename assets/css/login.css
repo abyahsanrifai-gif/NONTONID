@@ -1,0 +1,243 @@
+@keyframes munculDariBawah {
+  0% {
+    opacity: 0;
+    transform: translateY(30px); 
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);   
+  }
+}
+
+body {
+    background: url('../img/Background Perfilman.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex; 
+    justify-content: center;
+}
+
+.logo-pojok {
+    animation: munculDariBawah 1s ease-out forwards;
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+    position: absolute; 
+    top: 30px;          
+    left: 40px;         
+    font-size: 50px;    
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 4px #141414;
+    z-index: 10;        
+}
+
+.logo-pojok span {
+    color: red;         
+}
+
+.lang-container {
+    animation: munculDariBawah 1s ease-out forwards;
+    position: fixed;
+    top: 40px;
+    right: 40px;
+    z-index: 1000; 
+}
+
+#lang-switcher {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background-color: rgba(27, 27, 27, 0.900);
+    backdrop-filter: blur(5px);
+    color: white;
+    cursor: pointer;
+    font-family: sans-serif;
+  
+}
+    
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.judul-login {
+    animation: munculDariBawah 1s ease-out forwards;
+    font-size: 45px;
+    margin-top: -20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.input-namapengguna {
+    animation: munculDariBawah 1s ease-out forwards;
+    display: flex;
+    text-align: left;
+    font-size: 15px;
+    align-items: flex-end;
+    margin-top: 30px;
+}
+
+.input-email {
+    animation: munculDariBawah 1s ease-out forwards;
+    display: flex;
+    text-align: left;
+    font-size: 15px;
+    align-items: flex-end;
+    margin-top: 10px;
+}
+
+.input-sandi {
+    animation: munculDariBawah 1s ease-out forwards;
+    display: flex;
+    text-align: left;
+    font-size: 15px;
+    align-items: flex-end;
+    margin-top: 10px;
+}
+
+.login-box {
+    animation: munculDariBawah 1s ease-out forwards;
+    background-color: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(15px);
+    padding: 60px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.login-box h2 span { 
+    color: red; 
+}
+
+.daftar-box {
+    animation: munculDariBawah 1s ease-out forwards;
+    background-color: rgba(27, 27, 27, 0.500);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+.daftar-box h2 span {
+    color: red;
+}
+
+input {
+    animation: munculDariBawah 1s ease-out forwards;
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 5px 0;
+    background: rgba(27, 27, 27, 0.822);
+    backdrop-filter: blur(20px);
+    border: none;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-login {
+    width: 40%;
+    padding: 10px;
+    border-radius: 20px;
+    background: red;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-login:hover {
+    background: white;     
+    transform: translateY(-2px);
+    transition: 0.3s, box-shadow 0.3s;
+    color:black;
+}
+
+.btn-daftar {
+    margin-top: 20px;
+    width: 40%;
+    padding: 10px;
+    border-radius: 20px;
+    background: red;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-daftar:hover {
+    background: white;     
+    transform: translateY(-2px);
+    transition: 0.3s, box-shadow 0.3s;
+    color:black;
+}
+
+.forget-password {
+    text-align: left; 
+    width: 85%;       
+    margin: 5px auto 25px; 
+}
+
+.forget-password a {
+    color: #b3b3b3;    
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.forget-password a:hover {
+    color: white;      
+    text-decoration: underline;
+}
+
+.register-link {
+    animation: munculDariBawah 1s ease-out forwards;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 80vh;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+.register-link a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 40px;
+    margin-left: 50px ;
+    font-size: 14px;
+    color: #b3b3b3; 
+}
+
+.back-link a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
